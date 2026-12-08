@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/teaser.png" width="95%" alt="Fully test-time adaptation for GUI agents, and SOLO">
+  <img src="assets/teaser.webp" width="95%" alt="Fully test-time adaptation for GUI agents, and SOLO">
 </p>
 
 **TL;DR.** A deployed GUI agent gets one attempt per task and never sees ground truth. **SOLO** lets it keep improving its own weights anyway: auxiliary models read each episode to decide *what* to learn from, and a small LoRA adapter is updated by top-K self-distillation on the agent's own predictions.
