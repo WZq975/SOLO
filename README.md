@@ -26,7 +26,7 @@ GUI actions can be irreversible: an email sent is sent, a purchase placed is pla
 | :-- | :-- |
 | **Ground truth**: no labels, rewards, demonstrations or human feedback | Any signal that automated models compute from the agent's own episodes |
 | **Extra rollouts**: no retries, samples, branching, resets or practice runs | Any state that persists across the stream, external memory or weights |
-| **Other learning phases**: an off-the-shelf checkpoint, no training before or during the stream | |
+| **Other learning phases**: an off-the-shelf checkpoint, no training other than deployment | |
 
 ## Method: SOLO
 
