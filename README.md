@@ -2,6 +2,7 @@
 
 # One Rollout Is All You Get:<br>Fully Test-Time Adaptation for GUI Agents
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-brightgreen.svg)](https://iclr.cc/Conferences/2027)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.34321-b31b1b.svg?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.34321)
 [![PDF](https://img.shields.io/badge/Paper-PDF-blue.svg)](https://arxiv.org/pdf/2609.34321)
 [![Code](https://img.shields.io/badge/Code-coming%20soon-lightgrey.svg)](#code)
@@ -16,6 +17,7 @@
 
 ## News
 
+- **2026-12**: Accepted to **ICLR 2027**.
 - **2026-09**: Paper released on [arXiv](https://arxiv.org/abs/2609.34321).
 
 ## The Setting
@@ -74,11 +76,11 @@ SOLO improves on the frozen agent by three to six points on every stream with bo
 ## Citation
 
 ```bibtex
-@article{wang2026solo,
-  title   = {One Rollout Is All You Get: Fully Test-Time Adaptation for GUI Agents},
-  author  = {Wang, Ziqiang and Gu, Li and Chi, Zhixiang and Jiang, Linlian and Jiang, Zihuan and Guo, Linqiang and Reid, Siobhan and Liu, Zhi and Wang, Yang},
-  journal = {arXiv preprint arXiv:2609.34321},
-  year    = {2026}
+@inproceedings{wang2027solo,
+  title     = {One Rollout Is All You Get: Fully Test-Time Adaptation for {GUI} Agents},
+  author    = {Wang, Ziqiang and Gu, Li and Chi, Zhixiang and Jiang, Linlian and Jiang, Zihuan and Guo, Linqiang and Reid, Siobhan and Liu, Zhi and Wang, Yang},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027}
 }
 ```
 
